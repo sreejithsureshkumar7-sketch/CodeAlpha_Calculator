@@ -1,0 +1,1 @@
+let d=document.getElementById('d');function press(v){if(v==='C'){d.value='';return;}if(v==='='){try{d.value=eval(d.value)}catch{d.value='Error'};return;}d.value+=v;}document.addEventListener('keydown',e=>{if('0123456789+-*/.'.includes(e.key))press(e.key);if(e.key==='Enter')press('=');if(e.key==='Backspace')d.value=d.value.slice(0,-1);if(e.key==='Escape')press('C');});
