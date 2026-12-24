@@ -1,1 +1,40 @@
-<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Calculator</title><link rel="stylesheet" href="style.css"></head><body><div class="calc"><input id="d" readonly><div class="g"><button onclick="press('7')">7</button><button onclick="press('8')">8</button><button onclick="press('9')">9</button><button onclick="press('/')">/</button><button onclick="press('4')">4</button><button onclick="press('5')">5</button><button onclick="press('6')">6</button><button onclick="press('*')">*</button><button onclick="press('1')">1</button><button onclick="press('2')">2</button><button onclick="press('3')">3</button><button onclick="press('-')">-</button><button onclick="press('0')">0</button><button onclick="press('.')">.</button><button onclick="press('=')">=</button><button onclick="press('+')">+</button><button onclick="press('C')">C</button></div></div><script src="script.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="calc">
+  <div class="head">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8"/><path d="M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h.01M16 19h.01"/></svg>
+    <h1>Calculator <span lang="ta">/ கணிப்பான்</span></h1>
+  </div>
+  <label class="sr-only" for="d">Calculation display / கணக்கீட்டுத் திரை</label>
+  <input id="d" readonly placeholder="0" aria-live="polite">
+  <div class="g">
+    <button type="button" onclick="press('7')">7</button>
+    <button type="button" onclick="press('8')">8</button>
+    <button type="button" onclick="press('9')">9</button>
+    <button type="button" class="op" aria-label="Divide / வகு" onclick="press('/')">÷</button>
+    <button type="button" onclick="press('4')">4</button>
+    <button type="button" onclick="press('5')">5</button>
+    <button type="button" onclick="press('6')">6</button>
+    <button type="button" class="op" aria-label="Multiply / பெருக்கு" onclick="press('*')">×</button>
+    <button type="button" onclick="press('1')">1</button>
+    <button type="button" onclick="press('2')">2</button>
+    <button type="button" onclick="press('3')">3</button>
+    <button type="button" class="op" aria-label="Subtract / கழி" onclick="press('-')">−</button>
+    <button type="button" onclick="press('0')">0</button>
+    <button type="button" aria-label="Decimal point / தசமப் புள்ளி" onclick="press('.')">.</button>
+    <button type="button" class="eq" aria-label="Equals / சமம்" onclick="press('=')">=</button>
+    <button type="button" class="op" aria-label="Add / கூட்டு" onclick="press('+')">+</button>
+    <button type="button" class="clear" aria-label="Clear / அழி" onclick="press('C')">C <span lang="ta">/ அழி</span></button>
+  </div>
+  <p class="hint">Keyboard: numbers, + − × ÷, Enter = result, Esc = clear<br><span lang="ta">விசைப்பலகை: எண்கள், Enter = விடை, Esc = அழி</span></p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
